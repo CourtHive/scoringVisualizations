@@ -27,7 +27,7 @@ jobs:
           node-version: 26
           cache: pnpm
 
-      # Local dev resolves tods-competition-factory through
+      # Local dev resolves competition-factory through
       # `link:../factory` in pnpm-workspace.yaml. CI has no sibling checkout,
       # so the link must go before install or the package is unresolvable.
       #
@@ -44,7 +44,7 @@ jobs:
       # `typescript: 6.0.3` pin and the `js-yaml@4` security override.
       # Factory then resolves from the version devDependencies pins, which is
       # what consumers actually get -- `@latest` could drift ahead of it.
-      - name: Resolve tods-competition-factory from npm (strip the link override)
+      - name: Resolve competition-factory from npm (strip the link override)
         run: |
           node -e "
           const fs = require('fs');

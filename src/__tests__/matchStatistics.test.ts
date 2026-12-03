@@ -1,5 +1,5 @@
 import { buildEpisodes } from "../episodes/buildEpisodes";
-import { scoreGovernor } from "tods-competition-factory";
+import { scoreGovernor } from "competition-factory";
 import { feedMatchUp } from "../engine/feedMatchUp";
 import { describe, it, expect } from "vitest";
 import {

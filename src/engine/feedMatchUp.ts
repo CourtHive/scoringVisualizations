@@ -10,8 +10,8 @@
  * package. The shape — and the `Mcp*` names below, kept so the API is unchanged — is the MCP one.
  */
 
-import { scoreGovernor } from 'tods-competition-factory';
 import mcpFixtures from '../visualizations/data/syntheticMatches.json';
+import { scoreGovernor } from 'competition-factory';
 
 const { ScoringEngine } = scoreGovernor;
 

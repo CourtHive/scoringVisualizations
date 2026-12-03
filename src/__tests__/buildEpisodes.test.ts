@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { buildEpisodes } from '../episodes/buildEpisodes';
 import { feedMatchUp } from '../engine/feedMatchUp';
 
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 
 const { ScoringEngine } = scoreGovernor;
 

@@ -19,10 +19,10 @@ export default defineConfig({
       name: 'ScoringVisualizations',
     },
     rollupOptions: {
-      external: ['tods-competition-factory', 'd3', /^d3-/, 'tippy.js'],
+      external: ['competition-factory', 'd3', /^d3-/, 'tippy.js'],
       output: {
         globals: {
-          'tods-competition-factory': 'competitionFactory',
+          'competition-factory': 'competitionFactory',
           d3: 'd3',
           'tippy.js': 'tippy',
         },

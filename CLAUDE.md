@@ -71,7 +71,7 @@ Vite library mode outputs ES and UMD bundles to `dist/`. TypeScript declarations
 |---|---|
 | `d3` | Charting / SVG rendering |
 | `tippy.js` | Tooltips for interactive elements |
-| `tods-competition-factory` | TODS types and match data utilities (peer dependency) |
+| `competition-factory` | TODS types and match data utilities (peer dependency) |
 
 ## Key Conventions
 
