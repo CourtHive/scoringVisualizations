@@ -12,7 +12,7 @@ Part of the [CourtHive](https://github.com/CourtHive) ecosystem. Consumed by `ep
 pnpm add @courthive/scoring-visualizations
 ```
 
-`tods-competition-factory` (>=5.0.0) is a peer dependency and must be installed alongside. `d3` and `tippy.js` are bundled dependencies.
+`competition-factory` (^8.0.0) is a peer dependency and must be installed alongside. `d3` and `tippy.js` are bundled dependencies.
 
 ## Rendering patterns
 
@@ -191,7 +191,7 @@ const parsed = parseIONSportMatch(ionSportJson);
 ### Statistics
 
 #### `computeMatchStats(episodes, setFilter?): StatObject[]`
-Computes display-ready match statistics from an `Episode[]`, delegating calculation to `tods-competition-factory`. `setFilter` (0-based) restricts stats to a single set; omit for the whole match.
+Computes display-ready match statistics from an `Episode[]`, delegating calculation to `competition-factory`. `setFilter` (0-based) restricts stats to a single set; omit for the whole match.
 
 #### `computeMatchStatsFromMatchUp(matchUp, setFilter?): StatObject[]`
 Convenience wrapper — runs `buildEpisodes` then `computeMatchStats`.
@@ -267,7 +267,7 @@ Storybook (11 stories across the chart set, with live-playback and format-awaren
 | --- | --- |
 | `d3` | Charting / SVG rendering |
 | `tippy.js` | Tooltips for interactive elements |
-| `tods-competition-factory` | TODS types, `ScoringEngine`, and statistics (peer dependency) |
+| `competition-factory` | TODS types, `ScoringEngine`, and statistics (peer dependency) |
 
 ## License
 
