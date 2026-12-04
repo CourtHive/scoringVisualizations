@@ -27,7 +27,7 @@ and the unified data strategy for brush-driven visualizations.
 ### What changed and why
 
 - **All option/attribute names** are now camelCase (was mixed snake_case)
-- **Statistics** are now computed by `tods-competition-factory` (single source of truth)
+- **Statistics** are now computed by `competition-factory` (single source of truth)
 - **Data strategy** is unified: all visualizations accept `Episode[]` and can participate
   in brush-based filtering via a shared extent
 - **Direct-function charts** (`coronaChart`, `simpleChart`) are wrapped in the factory
@@ -272,14 +272,14 @@ tree.options(opts);
 
 ## 6. Statistics Migration
 
-Statistics are now computed by `tods-competition-factory`'s scoring engine.
+Statistics are now computed by `competition-factory`'s scoring engine.
 
 ### What changed
 
 - `computeMatchStats(episodes)` and `computeMatchStatsFromMatchUp(matchUp)` still
   work with the same signatures and return the same `StatObject[]` shape
 - The implementation delegates to factory's `calculateMatchStatistics()` + `toStatObjects()`
-- The `StatObject` type is now defined in and re-exported from `tods-competition-factory`
+- The `StatObject` type is now defined in and re-exported from `competition-factory`
 
 ### hive-eye-tracker impact
 
@@ -289,7 +289,7 @@ to work with no code changes. The return shape is identical.
 If you want to access factory's richer statistics (set filtering, stroke breakdown):
 
 ```typescript
-import { scoreGovernor } from "tods-competition-factory";
+import { scoreGovernor } from "competition-factory";
 const { calculateMatchStatistics, toStatObjects } = scoreGovernor;
 
 // Full statistics with set filter
