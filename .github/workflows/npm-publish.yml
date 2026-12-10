@@ -63,7 +63,7 @@ jobs:
           cache: pnpm
 
       - name: Strip link overrides for CI
-        # Local dev uses `tods-competition-factory: link:../factory`. CI has
+        # Local dev uses `competition-factory: link:../factory`. CI has
         # no sibling factory checkout, so strip the link override (in both
         # package.json and pnpm-workspace.yaml) and delete the lockfile so
         # pnpm resolves against the real published version pinned in deps.

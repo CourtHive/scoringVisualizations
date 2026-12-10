@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { describe, expect, it } from 'vitest';
 import { select } from 'd3';
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 
 import { buildEpisodes } from '../episodes/buildEpisodes';
 import { ptsMatch } from '../visualizations/ptsChart';

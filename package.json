@@ -43,7 +43,7 @@
     "game-tree",
     "momentum"
   ],
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.27.0",
   "engines": {
     "node": ">=24"
   },
@@ -53,12 +53,12 @@
     "tippy.js": "^6.3.7"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "^10.0.1",
-    "@storybook/addon-docs": "^10.2.17",
-    "@storybook/addon-links": "^10.2.17",
-    "@storybook/html-vite": "^10.2.17",
+    "@storybook/addon-docs": "^11.0.0",
+    "@storybook/addon-links": "^11.0.0",
+    "@storybook/html-vite": "^11.0.0",
     "@types/d3": "^7.4.3",
     "@typescript-eslint/eslint-plugin": "^8.58.0",
     "@typescript-eslint/parser": "^8.58.0",
@@ -68,14 +68,14 @@
     "globals": "^17.3.0",
     "happy-dom": "^21.0.3",
     "husky": "9.1.7",
-    "storybook": "^10.2.17",
-    "tods-competition-factory": "7.51.0",
+    "storybook": "^11.0.0",
+    "competition-factory": "8.0.0",
     "typescript": "^6.0.2",
     "vite": "^8.0.0",
     "vite-plugin-dts": "^5.0.0",
     "vitest": "^5.0.0"
   },
   "peerDependencies": {
-    "tods-competition-factory": "^7.1.0"
+    "competition-factory": "^8.0.0"
   }
 }

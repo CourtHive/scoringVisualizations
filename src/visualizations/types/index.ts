@@ -1,7 +1,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import type { EpisodeNeeded } from 'tods-competition-factory';
+import type { EpisodeNeeded } from 'competition-factory';
 /**
  * Type definitions for visualization data structures
  * Based on Universal Match Object (UMO) data model

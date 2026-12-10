@@ -1,4 +1,4 @@
-import type { EpisodeNeeded } from 'tods-competition-factory';
+import type { EpisodeNeeded } from 'competition-factory';
 
 export interface EpisodePoint {
   winner: number;
@@ -45,7 +45,7 @@ export interface EpisodeSet {
  * Same remedy courthive-components #581 applied to `SideExitProvenanceEntry`: re-export the
  * authority instead of keeping a copy free to drift from it.
  */
-export type { EpisodeNeeded } from 'tods-competition-factory';
+export type { EpisodeNeeded } from 'competition-factory';
 
 export interface Episode {
   action: 'addPoint';
