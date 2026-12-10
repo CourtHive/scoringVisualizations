@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.0](https://github.com/CourtHive/scoringVisualizations/compare/v0.2.32...v1.0.0) (2026-12-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* the peer dependency is now `competition-factory` `^8.0.0` in place of `tods-competition-factory` `^7.1.0`.
+
+### Features
+
+* depend on competition-factory 8.0 ([#207](https://github.com/CourtHive/scoringVisualizations/issues/207)) ([efe7a42](https://github.com/CourtHive/scoringVisualizations/commit/efe7a425e2f52ae38e0329bddc8bea58ba4bb642))
+
 ## [0.2.32](https://github.com/CourtHive/scoringVisualizations/compare/v0.2.31...v0.2.32) (2026-11-28)
 
 
