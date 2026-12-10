@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 
 import { buildEpisodes } from '../episodes/buildEpisodes';
 

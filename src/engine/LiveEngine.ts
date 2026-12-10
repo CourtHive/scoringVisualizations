@@ -12,7 +12,7 @@
  *   unsub();                       // stop listening
  */
 
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 
 // Use `any` for the engine type to avoid re-exporting factory internals
 // in the declaration file. The ScoringEngine API is well-known.

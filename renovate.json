@@ -42,7 +42,7 @@
     },
     {
       "matchPackageNames": [
-        "tods-competition-factory"
+        "competition-factory"
       ],
       "enabled": false
     }

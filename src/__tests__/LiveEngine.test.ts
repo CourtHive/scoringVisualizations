@@ -1,7 +1,7 @@
 import { describe, it, expect, vi } from 'vitest';
 import { LiveEngine } from '../engine/LiveEngine';
 
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 
 const { ScoringEngine } = scoreGovernor;
 

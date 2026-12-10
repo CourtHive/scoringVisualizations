@@ -8,8 +8,8 @@
  */
 
 import { computeMatchStats } from "../statistics/matchStatistics";
-import type { StatObject } from "tods-competition-factory";
 import { buildEpisodes } from "../episodes/buildEpisodes";
+import type { StatObject } from "competition-factory";
 import { keyWalk } from "./utils/keyWalk";
 import { generateId } from "./utils/generateId";
 import { select, scaleLinear } from "d3";
