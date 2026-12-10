@@ -4,7 +4,7 @@
  * Uses scoreGovernor.ScoringEngine (matching existing project pattern).
  */
 
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 import {
   parsePTFContent,
   parsePTFPoint,

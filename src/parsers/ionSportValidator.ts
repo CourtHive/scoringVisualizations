@@ -5,7 +5,7 @@
  * Handles substitutions, doubles serving rotation, and timestamp preservation.
  */
 
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 import {
   parseIONSportMatch,
   buildSubstitutionEvents,

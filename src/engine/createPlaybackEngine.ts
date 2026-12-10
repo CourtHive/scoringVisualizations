@@ -13,7 +13,7 @@
 import { LiveEngine } from './LiveEngine';
 import { getMcpFixture, RESULT_MAP } from './feedMatchUp';
 
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 
 const { ScoringEngine } = scoreGovernor;
 

@@ -14,7 +14,7 @@
  * carries `game.games` (which the factory has no field for) and a visualization `Point` with UI
  * handlers on it. Only `needed` is a shared contract, so only `needed` is pinned here.
  */
-import type { EpisodeNeeded, PointsToDecoration } from 'tods-competition-factory';
+import type { EpisodeNeeded, PointsToDecoration } from 'competition-factory';
 
 import type { Episode } from '../visualizations/types';
 

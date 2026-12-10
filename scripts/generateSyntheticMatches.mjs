@@ -12,7 +12,7 @@
  *
  * Usage: node scripts/generateSyntheticMatches.mjs
  */
-import { scoreGovernor } from 'tods-competition-factory';
+import { scoreGovernor } from 'competition-factory';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import fs from 'node:fs';
