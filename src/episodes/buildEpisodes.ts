@@ -1,4 +1,4 @@
-import type { EpisodeNeeded } from 'tods-competition-factory';
+import type { EpisodeNeeded } from 'competition-factory';
 
 import type { Episode } from './types';
 

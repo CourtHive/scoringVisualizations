@@ -1,7 +1,7 @@
 /**
  * Match Statistics — Factory Adapter
  *
- * Delegates all statistics computation to tods-competition-factory's scoringEngine.
+ * Delegates all statistics computation to competition-factory's scoringEngine.
  * This module preserves the public API (computeMatchStats, computeMatchStatsFromMatchUp,
  * StatObject type) while factory handles the actual calculations.
  *
@@ -10,9 +10,9 @@
 
 import type { Episode } from '../episodes/types';
 import { buildEpisodes } from '../episodes/buildEpisodes';
-import { calculateMatchStatistics, toStatObjects } from 'tods-competition-factory';
+import { calculateMatchStatistics, toStatObjects } from 'competition-factory';
 
-export type { StatObject } from 'tods-competition-factory';
+export type { StatObject } from 'competition-factory';
 
 // ── Helpers ────────────────────────────────────────────────────
 
