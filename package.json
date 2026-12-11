@@ -69,7 +69,7 @@
     "happy-dom": "^21.0.3",
     "husky": "9.1.7",
     "storybook": "^11.0.0",
-    "competition-factory": "8.0.1",
+    "competition-factory": "8.1.0",
     "typescript": "^6.0.2",
     "vite": "^8.0.0",
     "vite-plugin-dts": "^5.0.0",
