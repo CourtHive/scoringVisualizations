@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.0.2](https://github.com/CourtHive/scoringVisualizations/compare/v1.0.1...v1.0.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.1.0 ([#217](https://github.com/CourtHive/scoringVisualizations/issues/217)) ([6c2cff3](https://github.com/CourtHive/scoringVisualizations/commit/6c2cff37cffa189bb3dcea6fa6fc68e49e8fd038))
+* **deps:** update competition-factory to 8.1.1 ([#219](https://github.com/CourtHive/scoringVisualizations/issues/219)) ([ba29ad4](https://github.com/CourtHive/scoringVisualizations/commit/ba29ad48ff4990c2b0e5d24b825a13a93225a2f8))
+* **deps:** update competition-factory to 8.2.0 ([#222](https://github.com/CourtHive/scoringVisualizations/issues/222)) ([f514804](https://github.com/CourtHive/scoringVisualizations/commit/f5148044fe41cc951cdbf8192f20bfffcdb8745c))
+* **deps:** update competition-factory to 8.3.0 ([#225](https://github.com/CourtHive/scoringVisualizations/issues/225)) ([374539c](https://github.com/CourtHive/scoringVisualizations/commit/374539c93b220800b1b9150234ccaa6caa568a6b))
+* **deps:** update competition-factory to 8.3.1 ([#226](https://github.com/CourtHive/scoringVisualizations/issues/226)) ([bf9e5ec](https://github.com/CourtHive/scoringVisualizations/commit/bf9e5ec4c7849171c542ffdd90e453e313278f93))
+* **deps:** update competition-factory to 8.3.2 ([#227](https://github.com/CourtHive/scoringVisualizations/issues/227)) ([72ee372](https://github.com/CourtHive/scoringVisualizations/commit/72ee372f20b19da8eb4092f11c43f497ac411e6f))
+* **deps:** update competition-factory to 8.4.0 ([#228](https://github.com/CourtHive/scoringVisualizations/issues/228)) ([af61895](https://github.com/CourtHive/scoringVisualizations/commit/af6189512f74dc7956c6b12a28a1226e23963921))
+
+
+### Documentation
+
+* **readme:** point agents and integrators to the factory skills ([#220](https://github.com/CourtHive/scoringVisualizations/issues/220)) ([24e0309](https://github.com/CourtHive/scoringVisualizations/commit/24e03099aaa5cb02fabc0ad02255b764c5cc51cd))
+
 ## [1.0.1](https://github.com/CourtHive/scoringVisualizations/compare/v1.0.0...v1.0.1) (2026-12-10)
 
 
