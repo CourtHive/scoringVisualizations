@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/CourtHive/scoringVisualizations/compare/v1.0.4...v1.0.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.7.1 ([#243](https://github.com/CourtHive/scoringVisualizations/issues/243)) ([561683a](https://github.com/CourtHive/scoringVisualizations/commit/561683a04dcc62a13f04d72a049c1a26a0891b94))
+
 ## [1.0.4](https://github.com/CourtHive/scoringVisualizations/compare/v1.0.3...v1.0.4) (2026-12-25)
 
 
